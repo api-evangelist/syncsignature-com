@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SyncSignature provides a cloud‑based email signature generator and management platform for businesses of all sizes. Users can create professional signatures from 100+ templates, sync them across Google Workspace, Microsoft 365, and other email clients, and run banner campaigns. The service includes compliance tools, directory sync, and analytics to ensure brand consistency and security across an organization.
+SyncSignature provides email signature management software for teams using Google Workspace and Microsoft 365, along with a free signature generator for Gmail, Outlook, and Apple Mail. It enables centralized control of email signatures, banner campaigns, analytics, and compliance features for businesses.
 
-**Areas:** EmailSignature · SaaS · Marketing · Collaboration · Productivity · Company
+**Areas:** EmailSignature · SaaS · GoogleWorkspace · Microsoft365 · TeamManagement
 
 ## SyncSignature on APIs.io
 
 Everything profiled for SyncSignature is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/syncsignature-com/](https://apis.io/providers/syncsignature-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [SyncSignature API](https://apis.io/apis/syncsignature-com/syncsignature-api/) — API documentation for SyncSignature's email signature management platform.
 
 ### Published properties
 
@@ -95,10 +99,9 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://syncsignature.com/)
-- [Documentation](https://syncsignature.com/docs/)
+- [Documentation](https://docs.syncsignature.com/)
 - [API reference](https://docs.syncsignature.com/llms.txt)
 - [Pricing](https://syncsignature.com/pricing/)
-- [Support](https://syncsignature.com/contact)
 - [Blog](https://syncsignature.com/blog)
 - [Security](https://syncsignature.com/security/)
 - [Compliance](https://syncsignature.com/security/)
@@ -107,18 +110,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 24.7** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 23.9** — emerging · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 58.9 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 9.5 |
-| Developer ergonomics | 23.8 |
+| Developer ergonomics | 19.0 |
 | Access clarity | 53.6 |
 
-**Agent readiness 27.0** — agent-aware
+**Agent readiness 27.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -144,9 +147,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
